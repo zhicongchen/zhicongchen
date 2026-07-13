@@ -13,31 +13,14 @@
 
 I am a **Postdoctoral Fellow at the National University of Singapore**, working at the intersection of **computational social science, digital humanities, digital media, and communication research**.
 
-I use computational methods to examine how communication infrastructures reshape the dynamics of **knowledge, culture, and risk**. My research investigates how digital platforms structure health and political communication, particularly in anonymous and pseudonymous environments, where distinctive forms of identity management and social interaction can shape information disclosure, deception, social support, and collective behavior.
-
-My methodological interests include **text-as-data approaches, diachronic text mining, multilingual corpus analysis, semantic change, network analysis, and computational approaches to long-term shifts in discourse**.
+I use computational methods to study how communication infrastructures shape **knowledge, culture, and risk**, with particular attention to digital platforms, anonymous and pseudonymous environments, health and political communication, and long-term changes in discourse.
 
 ## 🔍 Research Interests
 
-* Digital platforms and communication infrastructures
-* Online anonymity, privacy, and safety
-* Health and political communication
-* Cultural analytics and digital humanities
-* Text mining and natural language processing
-* Diachronic semantics and multilingual corpora
-* Social and communication networks
-
-## 🧰 Methods and Tools
-
-| Area                            | Methods and Technologies                                                                                                           |
-| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| Natural language processing     | Word embeddings · Topic modeling · Semantic similarity · Diachronic semantic analysis · Multilingual text analysis                 |
-| Machine learning and statistics | Supervised learning · Unsupervised learning · Regression modeling · Classification · Clustering · Longitudinal modeling            |
-| Network and platform analysis   | Social network analysis · Communication networks · Community detection · Digital trace analysis · Online behavioral data           |
-| Data engineering                | Web scraping · API-based data collection · Corpus construction · Data cleaning · Feature engineering · Large-scale text processing |
-| Programming and analysis        | Python · R · pandas · NumPy · scikit-learn · Gensim · NetworkX · tidyverse                                                         |
-| Visualization                   | Matplotlib · ggplot2 · Network visualization · Exploratory data analysis                                                           |
-| Research infrastructure         | Git · GitHub · Jupyter · Quarto · Reproducible pipelines · Version-controlled research workflows                                   |
+* Digital platforms, online anonymity, privacy, and safety
+* Health, political, and risk communication
+* Cultural analytics, digital humanities, and semantic change
+* Computational text analysis, multilingual corpora, and communication networks
 
 ## 📚 Selected Publications
 
@@ -50,19 +33,21 @@ My methodological interests include **text-as-data approaches, diachronic text m
 * **Seeking anonymity on the Internet: The knowledge accumulation process and global usage of the Tor network.**
   *New Media & Society*, 2024. [DOI](https://doi.org/10.1177/14614448211072201)
 
-* **The Dark Web Privacy Dilemma: Linguistic Diversity, Talkativeness, and User Engagement on the Cryptomarket Forums.**
-  *Humanities and Social Sciences Communications*, 2023. [DOI](https://doi.org/10.1057/s41599-023-02424-0)
-
-* **Individualism with Chinese characteristics? Discerning cultural shifts in China using 50 years of printed texts.**
-  *American Psychologist*, 2021. [DOI](https://doi.org/10.1037/amp0000840)
-
 → See my [full publication list](https://scholar.google.com/citations?hl=en&user=mt_TyjoAAAAJ).
 
-## 🎓 Teaching
+## 🧰 Methods and Tools
 
-My teaching interests include computational social science, social media analytics, text as data, digital research methods, and communication theory.
+| Area                             | Methods and Technologies                                                                     |
+| -------------------------------- | -------------------------------------------------------------------------------------------- |
+| Computational text analysis      | NLP · Word embeddings · Topic modeling · Diachronic semantics · Multilingual corpus analysis |
+| Statistical and network analysis | Regression · Classification · Clustering · Longitudinal modeling · Social network analysis   |
+| Data workflows                   | Web scraping · APIs · Corpus construction · Data cleaning · Feature engineering              |
+| Programming and reproducibility  | Python · R · pandas · scikit-learn · Gensim · NetworkX · Git · Jupyter                       |
 
-→ Visit my [teaching page](https://zhicongchen.github.io/teaching/).
+## 💻 Featured Work
+
+* [`histwords-chinese`](https://github.com/zhicongchen/histwords-chinese) — Training and validating yearly word embeddings on Chinese corpora
+* [`summer-institute`](https://github.com/compsocialscience/summer-institute) — Open materials for the Summer Institutes in Computational Social Science
 
 ---
 
