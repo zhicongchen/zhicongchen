@@ -2,7 +2,7 @@
 
 # Zhicong Chen, Ph.D.
 
-### Computational Social Science · Digital Humanities
+### Computational Social Science · Digital Humanities · NLP · Network Analysis
 
 [![Website](https://img.shields.io/badge/Website-zhicongchen.github.io-0969da?style=flat-square\&logo=githubpages\&logoColor=white)](https://zhicongchen.github.io/)
 [![Google Scholar](https://img.shields.io/badge/Google-Scholar-4285F4?style=flat-square\&logo=googlescholar\&logoColor=white)](https://scholar.google.com/citations?user=mt_TyjoAAAAJ&hl=en)
@@ -11,48 +11,37 @@
 
 ## 👋 About Me
 
-I am a **Postdoctoral Fellow at the National University of Singapore**, working at the intersection of **computational social science, digital humanities, digital media, and communication research**.
+I am a computational social scientist and Postdoctoral Fellow at the National University of Singapore. I build reproducible computational workflows for analyzing large-scale textual, behavioral, and network data. My work focuses on natural language processing, diachronic semantic analysis, multilingual corpora, digital trace data, and online communication networks.
 
-I use computational methods to study how communication infrastructures shape **knowledge, culture, and risk**, with particular attention to digital platforms, anonymous and pseudonymous environments, health and political communication, and long-term changes in discourse.
+## 💻 Technical Focus
 
-## 🔍 Research Interests
-
-* Digital platforms, online anonymity, privacy, and safety
-* Health, political, and risk communication
-* Cultural analytics, digital humanities, and semantic change
-* Computational text analysis, multilingual corpora, and communication networks
-
-## 📚 Selected Publications
-
-* **Framing the world: Strategic narratives of foreign states in China’s mainstream media (1950–2019).**
-  *PLOS ONE*, 2026. [DOI](https://doi.org/10.1371/journal.pone.0351772)
-
-* **Tales of Twin Forums on the Dark and Surface Web: Social Interactions and User Sustainability in Anonymous Online Communities.**
-  *EPJ Data Science*, 2025. [DOI](https://doi.org/10.1140/epjds/s13688-025-00614-1)
-
-* **Seeking anonymity on the Internet: The knowledge accumulation process and global usage of the Tor network.**
-  *New Media & Society*, 2024. [DOI](https://doi.org/10.1177/14614448211072201)
-
-→ See my [full publication list](https://scholar.google.com/citations?hl=en&user=mt_TyjoAAAAJ).
+* Natural language processing and text-as-data
+* Word embeddings and semantic similarity
+* Diachronic and multilingual corpus analysis
+* Topic modeling and document classification
+* Social and communication network analysis
+* Digital trace and platform data analysis
+* Reproducible computational research workflows
 
 ## 🧰 Methods and Tools
 
-| Area                             | Methods and Technologies                                                                     |
-| -------------------------------- | -------------------------------------------------------------------------------------------- |
-| Computational text analysis      | NLP · Word embeddings · Topic modeling · Diachronic semantics · Multilingual corpus analysis |
-| Statistical and network analysis | Regression · Classification · Clustering · Longitudinal modeling · Social network analysis   |
-| Data workflows                   | Web scraping · APIs · Corpus construction · Data cleaning · Feature engineering              |
-| Programming and reproducibility  | Python · R · pandas · scikit-learn · Gensim · NetworkX · Git · Jupyter                       |
+| Area                        | Technologies                                                        |
+| --------------------------- | ------------------------------------------------------------------- |
+| Programming                 | Python · R · SQL                                                    |
+| Data processing             | pandas · NumPy · tidyverse · data.table                             |
+| Machine learning            | scikit-learn · Classification · Clustering · Feature engineering    |
+| Natural language processing | Gensim · Word embeddings · Topic modeling · Semantic similarity     |
+| Network analysis            | NetworkX · igraph · Community detection · Network visualization     |
+| Data collection             | Web scraping · REST APIs · Digital trace data · Corpus construction |
+| Visualization               | Matplotlib · ggplot2 · Exploratory data analysis                    |
+| Reproducibility             | Git · GitHub · Jupyter · Quarto · Version-controlled workflows      |
 
-## 💻 Featured Work
-
-* [`histwords-chinese`](https://github.com/zhicongchen/histwords-chinese) — Training and validating yearly word embeddings on Chinese corpora
-* [`summer-institute`](https://github.com/compsocialscience/summer-institute) — Open materials for the Summer Institutes in Computational Social Science
+For publications and research outputs, visit my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=mt_TyjoAAAAJ).
 
 ---
 
 <div align="center">
 
-*Studying how communication infrastructures shape knowledge, culture, and risk.*
+*Building computational tools to study language, networks, and digital behavior.*
 
 </div>
