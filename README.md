@@ -1,4 +1,4 @@
-<div align="center">
+<div>
 
 # Zhicong Chen, Ph.D.
 
@@ -13,7 +13,7 @@
 
 I am a computational social scientist and Postdoctoral Fellow at the National University of Singapore. I build reproducible computational workflows for analyzing large-scale textual, behavioral, and network data. My work focuses on natural language processing, diachronic semantic analysis, multilingual corpora, digital trace data, and online communication networks.
 
-## 💻 Technical Focus
+## 💻 Technical Expertise
 
 * Natural language processing and text-as-data
 * Word embeddings and semantic similarity
@@ -40,8 +40,4 @@ For publications and research outputs, visit my [Google Scholar profile](https:/
 
 ---
 
-<div align="center">
-
-*Building computational tools to study language, networks, and digital behavior.*
-
-</div>
+Building computational tools to study language, networks, and digital behavior.
