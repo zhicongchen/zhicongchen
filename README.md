@@ -11,7 +11,7 @@
 
 ## 👋 About Me
 
-I am a computational social scientist and Postdoctoral Fellow at the National University of Singapore. I build reproducible computational workflows for analyzing large-scale textual, behavioral, and network data. My work focuses on natural language processing, diachronic semantic analysis, multilingual corpora, digital trace data, and online communication networks.
+I am a computational social scientist at the National University of Singapore (NUS). I build reproducible computational workflows for analyzing large-scale textual, behavioral, and network data. My work focuses on natural language processing, diachronic semantic analysis, multilingual corpora, digital trace data, and online communication networks.
 
 ## 💻 Technical Expertise
 
