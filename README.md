@@ -2,7 +2,7 @@
 
 # Zhicong Chen, Ph.D.
 
-### Computational Social Science · Digital Humanities · NLP · Network Analysis
+### Computational Social Science · Digital Humanities · Natural Language Processing · Network Analysis
 
 [![Website](https://img.shields.io/badge/Website-zhicongchen.github.io-0969da?style=flat-square\&logo=githubpages\&logoColor=white)](https://zhicongchen.github.io/)
 [![Google Scholar](https://img.shields.io/badge/Google-Scholar-4285F4?style=flat-square\&logo=googlescholar\&logoColor=white)](https://scholar.google.com/citations?user=mt_TyjoAAAAJ&hl=en)
@@ -27,13 +27,13 @@ I am a computational social scientist at the National University of Singapore (N
 
 | Area                        | Technologies                                                        |
 | --------------------------- | ------------------------------------------------------------------- |
-| Programming                 | Python · R · SQL                                                    |
+| Natural language processing | Gensim · Word embeddings · Topic modeling · Semantic similarity     |
 | Data processing             | pandas · NumPy · tidyverse · data.table                             |
 | Machine learning            | scikit-learn · Classification · Clustering · Feature engineering    |
-| Natural language processing | Gensim · Word embeddings · Topic modeling · Semantic similarity     |
 | Network analysis            | NetworkX · igraph · Community detection · Network visualization     |
 | Data collection             | Web scraping · REST APIs · Digital trace data · Corpus construction |
 | Visualization               | Matplotlib · ggplot2 · Exploratory data analysis                    |
+| Programming                 | Python · R · SQL                                                    |
 | Reproducibility             | Git · GitHub · Jupyter · Quarto · Version-controlled workflows      |
 
 For publications and research outputs, visit my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=mt_TyjoAAAAJ).
