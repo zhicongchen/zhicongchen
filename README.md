@@ -1,43 +1,20 @@
-<div>
-
 # Zhicong Chen, Ph.D.
 
-### Computational Social Science · Digital Humanities · Natural Language Processing · Network Analysis
+<!-- [![Website](https://img.shields.io/badge/Website-zhicongchen.github.io-003D7C?style=flat-square&logo=githubpages&logoColor=white)](https://zhicongchen.github.io/) -->
+<!-- [![DUSIET](https://img.shields.io/badge/Project-DUSIET-1A5A9E?style=flat-square)](https://zhicongchen.github.io/research.html) -->
+<!-- [![Google Scholar](https://img.shields.io/badge/Google_Scholar-00264F?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=mt_TyjoAAAAJ&hl=en) -->
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-003D7C?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jssyczc) -->
+<!-- [![X](https://img.shields.io/badge/X-00264F?style=flat-square&logo=x&logoColor=white)](https://x.com/jssyczc) -->
+<!-- [![ORCID](https://img.shields.io/badge/ORCID-003D7C?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-0334-9454) -->
 
-[![Website](https://img.shields.io/badge/Website-zhicongchen.github.io-0969da?style=flat-square\&logo=githubpages\&logoColor=white)](https://zhicongchen.github.io/)
-[![Google Scholar](https://img.shields.io/badge/Google-Scholar-4285F4?style=flat-square\&logo=googlescholar\&logoColor=white)](https://scholar.google.com/citations?user=mt_TyjoAAAAJ&hl=en)
+I use computational methods to study the **[Diffusion, Use, and Societal Impacts of Emerging Technologies (DUSIET)](https://zhicongchen.github.io/research.html)**—from anonymity networks to artificial intelligence—to inform online safety and digital governance.
 
-</div>
-
-## 👋 About Me
-
-I am a computational social scientist at the National University of Singapore (NUS). I build reproducible computational workflows for analyzing large-scale textual, behavioral, and network data. My work focuses on natural language processing, diachronic semantic analysis, multilingual corpora, digital trace data, and online communication networks.
-
-## 💻 Technical Expertise
-
-* Natural language processing and text-as-data
-* Word embeddings and semantic similarity
-* Diachronic and multilingual corpus analysis
-* Topic modeling and document classification
-* Social and communication network analysis
-* Digital trace and platform data analysis
-* Reproducible computational research workflows
-
-## 🧰 Methods and Tools
-
-| Area                        | Technologies                                                        |
-| --------------------------- | ------------------------------------------------------------------- |
-| Natural language processing | Gensim · Word embeddings · Topic modeling · Semantic similarity     |
-| Data processing             | pandas · NumPy · tidyverse · data.table                             |
-| Machine learning            | scikit-learn · Classification · Clustering · Feature engineering    |
-| Network analysis            | NetworkX · igraph · Community detection · Network visualization     |
-| Data collection             | Web scraping · REST APIs · Digital trace data · Corpus construction |
-| Visualization               | Matplotlib · ggplot2 · Exploratory data analysis                    |
-| Programming                 | Python · R · SQL                                                    |
-| Reproducibility             | Git · GitHub · Jupyter · Quarto · Version-controlled workflows      |
-
-For publications and research outputs, visit my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=mt_TyjoAAAAJ).
-
----
-
-Building computational tools to study language, networks, and digital behavior.
+<p align="center">
+  <a href="https://zhicongchen.github.io/research.html">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://zhicongchen.github.io/assets/dusiet-lifecycle-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://zhicongchen.github.io/assets/dusiet-lifecycle-light.svg" />
+      <img alt="The DUSIET lifecycle: Diffusion, Use, and Societal impacts, with a governance rail below pointing up to all three stages." src="https://zhicongchen.github.io/assets/dusiet-lifecycle-light.svg" width="640" />
+    </picture>
+  </a>
+</p>
