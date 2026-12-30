@@ -10,16 +10,16 @@
 I use computational methods to study the **[Diffusion, Use, and Societal Impacts of Emerging Technologies (DUSIET)](https://zhicongchen.github.io/research.html)**, from anonymity networks to artificial intelligence, to inform online safety and digital governance.
 
 ```mermaid
-flowchart BT
-  G["Governance: Online safety, moderation, regulation, and legitimacy"]
+flowchart TD
+  subgraph Stages["DUSIET Lifecycle"]
+    direction TB
+    D["Diffusion: Who adopts the technology, through what channel, and why?"] --> U["Use: What do people do with it, and how?"] --> SI["Societal Impacts: What change does it bring to societies?"]
+  end
+
+  G["Governance"]
   G -.-> D
   G -.-> U
   G -.-> SI
-
-  subgraph Stages["DUSIET Lifecycle"]
-    direction LR
-    D["Diffusion: Who adopts the technology, through what channel, and why?"] --> U["Use: What do people do with it, and how?"] --> SI["Societal impacts: What change does it bring to societies?"]
-  end
 
   style D fill:#FFFFFF,stroke:#003D7C,color:#0C2038,stroke-width:2px
   style U fill:#63A4E6,stroke:#003D7C,color:#0C2038,stroke-width:2px
